@@ -35,7 +35,7 @@
 
 <svelte:window bind:innerWidth={width} />
 
-<body class="flex min-h-screen w-full flex-row">
+<div class="flex min-h-screen w-full flex-row">
 	{#if sidebarState !== 'hidden'}
 		<aside
 			class={twMerge(
@@ -126,4 +126,4 @@
 			<slot />
 		</div>
 	</div>
-</body>
+</div>

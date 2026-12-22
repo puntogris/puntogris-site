@@ -21,7 +21,9 @@ const pathname = Astro.url.pathname;
 		<ClientRouter />
 	</head>
 
-	<SidebarLayout {pathname} client:load>
-		<slot />
-	</SidebarLayout>
+	<body>
+		<SidebarLayout {pathname} client:load>
+			<slot />
+		</SidebarLayout>
+	</body>
 </html>
